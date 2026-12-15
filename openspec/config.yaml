@@ -1,0 +1,41 @@
+schema: team-sdd
+
+context: |
+  Language: zh-CN
+  所有产物用简体中文撰写；OpenSpec 结构性标题（## ADDED Requirements、### Requirement:、#### Scenario: 等）与 SHALL/MUST 关键字保持英文。
+  本项目是围绕 OpenSpec CLI 的规格驱动开发脚手架/启动模板，可作为工程模板、原型模板与自定义规格存放地。
+  技术栈与部署约束：[在此填写团队真实约束——后端框架、前端框架、数据库、docker/线上配置等；生成产物须遵守]。
+  宪法：openspec/constitution.md 的原则高于其他开发惯例，冲突时指出并遵守。
+  规格只写"做什么"（可观察行为），实现细节留给 design 与 tasks。
+
+# 按产物的规则（约束产物内容，不是操作建议）
+rules:
+  proposal:
+    - 破坏性变更显式标 BREAKING 并给迁移路径
+    - 能力清单须先调研现有规格，复用既有能力路径
+    - 未决问题最多 3 个，其余转为假设
+  specs:
+    - 每条需求至少一个场景，覆盖正常与关键边界路径
+    - 新能力 delta 首节给 Purpose；REMOVED 给 Reason 与 Migration
+    - 需求描述不超过 500 字，一条需求陈述一个行为
+  design:
+    - 对照宪法逐条检查，偏离须书面理由并经人批准
+    - 技术上下文须含部署/运行环境约束
+  tasks:
+    - 默认含测试任务（先写先失败）；每任务含确切文件路径与验证方式
+    - 收尾组只做集成检查：全量回归 + 对照 delta 核对
+  prototype:
+    - 基于 assets/prototype 指定的 UI 模板，独立可演示、带 mock 数据
+    - 原型须人审确认后才可进入实现
+  test-report:
+    - 诚实记录通过/失败与未覆盖项，不得把部分完成写成通过
+
+# 按操作的建议（apply/archive 的执行建议，与产物规则分离）
+operations:
+  apply:
+    guidance:
+      - 实现严格贴合任务范围，超出规格的工作暂停上报
+      - 验证通过后立即勾选任务
+  archive:
+    guidance:
+      - 合并与移动前经用户确认；同步受阻如实报告
