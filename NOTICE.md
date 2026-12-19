@@ -5,7 +5,7 @@
 ## Fission-AI/OpenSpec（运行时依赖 + 方法论来源）
 
 来源：https://github.com/Fission-AI/OpenSpec
-使用方式：本脚手架依赖 OpenSpec CLI（`@fission-ai/openspec`，MIT）作为规格状态与校验引擎；自定义 schema `team-sdd` fork 自其 `spec-driven` schema；变更文件夹结构、增量规格（ADDED/MODIFIED/REMOVED/RENAMED）格式、规划边界/诚实勾选/同步后归档等工作流纪律源自该项目。
+使用方式：本脚手架依赖 OpenSpec CLI（`@fission-ai/openspec`，MIT）作为规格状态与校验引擎；自定义 schema `default-sdd` fork 自其 `spec-driven` schema；变更文件夹结构、增量规格（ADDED/MODIFIED/REMOVED/RENAMED）格式、规划边界/诚实勾选/同步后归档等工作流纪律源自该项目。
 
 ```text
 MIT License

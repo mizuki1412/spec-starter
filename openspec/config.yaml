@@ -1,4 +1,4 @@
-schema: team-sdd
+schema: default-sdd
 
 context: |
   Language: zh-CN

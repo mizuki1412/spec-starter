@@ -5,7 +5,7 @@ description: 规格工作流的提案阶段：为一个变更生成全部规划�
 
 # spec-propose — 创建变更提案
 
-为一个变更创建规划产物，由 OpenSpec CLI（默认 schema `team-sdd`）管理状态与校验。
+为一个变更创建规划产物，由 OpenSpec CLI（默认 schema `default-sdd`）管理状态与校验。
 
 **规划边界（不可违反）**：触发本工作流的请求只授权规划。即使用户说"帮我实现XX"，也只做完规划产物就停下，同一轮不得开始实现、不得编辑项目代码。产物呈现后，等用户新指令再进入 spec-apply。
 
@@ -26,7 +26,7 @@ description: 规格工作流的提案阶段：为一个变更生成全部规划�
    ```bash
    openspec new change "<name>"
    ```
-   默认用 config 的 team-sdd；用户显式指定其他 schema 时加 `--schema <name>`。失败则报告并停下。
+   默认用 config 的 default-sdd；用户显式指定其他 schema 时加 `--schema <name>`。失败则报告并停下。
 
 4. **取构建序**
    ```bash

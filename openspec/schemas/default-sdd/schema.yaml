@@ -1,4 +1,4 @@
-name: team-sdd
+name: default-sdd
 version: 1
 description: 团队规格驱动工作流 - 提案 → 增量规格 → 方案 → 原型(可选) → 任务 → 测试报告(可选)
 artifacts:

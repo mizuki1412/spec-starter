@@ -16,6 +16,8 @@
 
 ```text
 AGENTS.md                  # 本文件：总纲与全局纪律
+new-project.bat            # 一键生成新项目：复制模板并改造成新系统的 spec 项目
+scripts/                   # 模板生成脚本（new-project.ps1；不复制进新项目）
 .agents/skills/            # 五个工作流技能（驱动 openspec 命令）
 │   ├── spec-explore/      # 探索：只读思考搭档
 │   ├── spec-propose/      # 提案：生成全部规划产物（不写代码）
@@ -23,9 +25,9 @@ AGENTS.md                  # 本文件：总纲与全局纪律
 │   ├── spec-apply/        # 实现：按 tasks 逐项实现并勾选
 │   └── spec-archive/      # 归档：合并增量回主规格库，封存变更
 openspec/                  # OpenSpec CLI 工作区（基座）
-├── config.yaml            # schema: team-sdd；context/rules 注入技术栈与宪法
+├── config.yaml            # schema: default-sdd；context/rules 注入技术栈与宪法
 ├── constitution.md        # 项目宪法：优先级高于其他约定
-├── schemas/team-sdd/      # 自定义 schema + 中文模板（产物结构唯一来源）
+├── schemas/default-sdd/   # 自定义 schema + 中文模板（产物结构唯一来源）
 │   ├── schema.yaml
 │   └── templates/         # proposal / spec / design / prototype / tasks / test-report
 ├── specs/                 # 主规格库：系统当前真相，按能力组织
